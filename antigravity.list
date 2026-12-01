@@ -1,0 +1,33 @@
+# Google Antigravity
+
+# Main Service
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN,antigravity-unleash.goog
+
+# AI & Language Server
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-SUFFIX,rep.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+
+# Authentication
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,www.googleapis.com
+DOMAIN,lh3.googleusercontent.com
+
+# Download & Update
+DOMAIN,storage.googleapis.com
+DOMAIN,edgedl.me.gvt1.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,chromewebstore.google.com
+
+# Telemetry & Client Services
+DOMAIN,feedback-pa.googleapis.com
+DOMAIN,firebaselogging-pa.googleapis.com
