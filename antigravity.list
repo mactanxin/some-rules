@@ -31,3 +31,13 @@ DOMAIN,chromewebstore.google.com
 # Telemetry & Client Services
 DOMAIN,feedback-pa.googleapis.com
 DOMAIN,firebaselogging-pa.googleapis.com
+
+# Gemini Web
+DOMAIN-SUFFIX,gemini.google.com,🇺🇸
+
+# Google AI Studio
+DOMAIN,ai.google.dev,🇺🇸
+DOMAIN,aistudio.google.com,🇺🇸
+
+# Gemini API
+DOMAIN,generativelanguage.googleapis.com,🇺🇸
