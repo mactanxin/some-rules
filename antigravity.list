@@ -1,32 +1,32 @@
-# Google Antigravity
-# Antigravity
+# ==================================================
+# Google Antigravity / Gemini / AI Studio
+# ==================================================
+
+# Antigravity - Main Service
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN,antigravity-unleash.goog
+
+# Antigravity - AI Core
 DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,businessaicode.googleapis.com
-DOMAIN-SUFFIX,antigravity.google.com
-DOMAIN-SUFFIX,antigravity.google
-
-# Main Service
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,antigravity.google.com
-DOMAIN,antigravity-unleash.goog
-
-# AI & Language Server
-DOMAIN,cloudcode-pa.googleapis.com
-DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,aicode.googleapis.com
-DOMAIN,businessaicode.googleapis.com
-DOMAIN,aiplatform.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN-SUFFIX,rep.googleapis.com
+
+# Gemini API / Vertex AI
 DOMAIN,generativelanguage.googleapis.com
+DOMAIN,aiplatform.googleapis.com
 
 # Authentication
 DOMAIN,accounts.google.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,www.googleapis.com
+DOMAIN,apis.google.com
 DOMAIN,lh3.googleusercontent.com
 
 # Download & Update
@@ -49,11 +49,7 @@ DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.googleapis.com
-DOMAIN,accounts.google.com
-DOMAIN,apis.google.com
-DOMAIN,www.googleapis.com
-DOMAIN-SUFFIX,gstatic.com
-DOMAIN-SUFFIX,googleusercontent.com
 
-# Gemini API
-DOMAIN,jetski-webchannel.googleapis.com
+# Optional
+# DOMAIN,oauthaccountmanager.googleapis.com
+# DOMAIN,play.googleapis.com
